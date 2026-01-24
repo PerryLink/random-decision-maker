@@ -1,0 +1,32 @@
+[tool.poetry]
+name = "random-decision-maker"
+version = "0.1.0"
+description = "解决纠结症的命令行工具 - 帮你做选择"
+authors = ["PerryLink <novelnexusai@outlook.com>"]
+license = "Apache-2.0"
+readme = "README.md"
+packages = [{include = "random_decision_maker", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+rich = "^13.7.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.3"
+black = "^23.12.1"
+ruff = "^0.1.9"
+
+[tool.poetry.scripts]
+decide = "random_decision_maker.cli:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 88
+target-version = ['py38']
+
+[tool.ruff]
+line-length = 88
+target-version = "py38"
