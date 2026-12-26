@@ -1,8 +1,7 @@
 # 🎲 Random Decision Maker
 
-[![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![Python](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-green.svg)](LICENSE)
-[![PyPI](https://img.shields.io/pypi/v/random-decision-maker.svg)](https://pypi.org/project/random-decision-maker/)
 
 > A command-line tool that makes decisions for you — because choices are hard.
 
@@ -21,13 +20,13 @@ Stop overthinking lunch, weekend plans, or anything else. Just let `decide` hand
 ## 📦 Installation
 
 ```bash
-pip install random-decision-maker
+pip install git+https://github.com/PerryLink/random-decision-maker.git
 ```
 
 Or with Poetry:
 
 ```bash
-poetry add random-decision-maker
+poetry add git+https://github.com/PerryLink/random-decision-maker.git
 ```
 
 ## 🚀 Quick Start
@@ -119,9 +118,8 @@ Copyright 2026 PerryLink \<novelnexusai@outlook.com\>
 
 # 🎲 随机决策器
 
-[![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![Python](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-green.svg)](LICENSE)
-[![PyPI](https://img.shields.io/pypi/v/random-decision-maker.svg)](https://pypi.org/project/random-decision-maker/)
 
 > 纠结症患者的福音 — 让量子计算帮你做选择
 
@@ -140,13 +138,13 @@ Copyright 2026 PerryLink \<novelnexusai@outlook.com\>
 ## 📦 安装
 
 ```bash
-pip install random-decision-maker
+pip install git+https://github.com/PerryLink/random-decision-maker.git
 ```
 
 或使用 Poetry：
 
 ```bash
-poetry add random-decision-maker
+poetry add git+https://github.com/PerryLink/random-decision-maker.git
 ```
 
 ## 🚀 快速开始

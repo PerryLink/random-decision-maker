@@ -27,6 +27,7 @@ def test_make_decision_single_option():
 def test_simulate_thinking():
     """测试思考模拟"""
     import time
+
     start = time.time()
     simulate_thinking(0.1)
     duration = time.time() - start

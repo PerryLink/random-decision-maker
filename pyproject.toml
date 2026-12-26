@@ -8,7 +8,7 @@ readme = "README.md"
 packages = [{include = "random_decision_maker", from = "src"}]
 
 [tool.poetry.dependencies]
-python = "^3.8"
+python = "^3.10"
 rich = "^13.7.0"
 
 [tool.poetry.group.dev.dependencies]

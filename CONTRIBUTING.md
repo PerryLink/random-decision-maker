@@ -25,7 +25,7 @@ If you find a bug or have a feature request:
 
 ### Prerequisites
 
-- Python 3.8+
+- Python 3.10+
 - [Poetry](https://python-poetry.org/docs/#installation)
 
 ### Steps
